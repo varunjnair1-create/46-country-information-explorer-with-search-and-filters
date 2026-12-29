@@ -4,7 +4,7 @@ A React + Vite web application for exploring country information with search, fi
 
 ## Live Links
 - **GitHub Repo:** https://github.com/varunjnair1-create/46-country-information-explorer-with-search-and-filters
-- **Live Demo:** *(add your Vercel link after Step 10)*
+- **Live Demo:** https://46-country-information-explorer-wit.vercel.app
 
 ## Data
-Country details: mledoze/countries. Population: World Bank. Flags: flagcdn.com.[cite: 15]
+Country details: mledoze/countries. Population: World Bank. Flags: flagcdn.com.
